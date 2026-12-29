@@ -1,0 +1,40 @@
+/* Command Center: density and chart rules carried over from the AI Studio dashboard */
+.cc{container-type:inline-size;font-size:12px;line-height:16px}
+.cc-top{position:sticky;top:0;z-index:8;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;min-height:52px;padding:8px 16px;background:var(--background);border-bottom:1px solid var(--border)}
+.cc-top h1{font-size:16px;line-height:20px;letter-spacing:-.01em}
+.cc-top .fld,.cc-top .b2{min-height:32px;font-size:12px}
+.dash-stack{display:flex;flex-direction:column;gap:12px;padding:12px 12px 24px}
+.dash-row{display:flex;flex-wrap:wrap;gap:12px}
+.dash-row>*{flex:var(--w) 1 min(100%,280px);min-width:0}
+.dash-row>.dash-wide{flex-basis:min(100%,520px)}
+@container (min-width:1080px){.dash-row{flex-wrap:nowrap}.dash-row>*,.dash-row>.dash-wide{flex:var(--w) 1 0}}
+.card{display:flex;flex-direction:column;gap:8px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--card);scroll-margin:72px;transition:box-shadow .18s}
+.card[data-hit]{box-shadow:0 0 0 2px var(--ring)}
+.card>header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dash-title{font-size:13px;font-weight:500;line-height:18px}
+.dash-value{letter-spacing:-.025em;font-variant-numeric:tabular-nums;font-size:28px;font-weight:600;line-height:32px}
+.dash-num,.cc td,.cc b{font-variant-numeric:tabular-nums}
+.dash-dim{color:var(--muted-foreground)}.dash-good{color:var(--status-completed)}.dash-bad{color:var(--status-failed)}
+.dash-kv{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dash-list{display:flex;flex-direction:column;flex:1;justify-content:space-between}
+.dash-list>*{padding:5px 0;flex:1}.dash-list>*+*{border-top:1px solid var(--border)}
+.dash-list button{width:100%;display:flex;align-items:center;gap:8px;padding:5px 0;font-size:12px;line-height:16px}
+.dash-list button:hover{text-decoration:underline;text-underline-offset:3px}
+.dash-meters{display:grid;grid-template-columns:auto minmax(20px,1fr) auto;align-content:space-around;align-items:center;gap:8px;flex:1}
+.dash-meters .pbar{height:8px}
+.dash-clip{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.dash-table{width:100%;border-collapse:collapse;font-size:12px}
+.dash-table th{height:24px;color:var(--muted-foreground);font-weight:400;text-align:left}
+.dash-table th,.dash-table td{padding:4px 6px;border-bottom:1px solid var(--border)}
+.dash-table tr>:first-child{padding-left:0}.dash-table tr>:last-child{padding-right:0}.dash-table tbody tr:last-child td{border-bottom:0}
+.dash-table .r{text-align:right;white-space:nowrap}.dash-table .c{max-width:0;width:100%}
+.plot{flex:1;min-width:0;position:relative}.plot svg{position:absolute;inset:0;display:block}
+.chart-t{fill:var(--muted-foreground);font-size:11px;font-variant-numeric:tabular-nums}.chart-ink{fill:var(--foreground)}.chart-on{fill:var(--card);font-weight:500;pointer-events:none}
+.chart-mid{text-anchor:middle}.chart-end{text-anchor:end}
+.chart-bar:hover path{opacity:.75}.chart-stream{transition:opacity .12s}
+.chart-gauge{width:100%;max-width:136px;margin:auto}
+.swatch{width:8px;height:8px;border-radius:2px;flex:none;display:inline-block}
+.tip{position:fixed;z-index:60;pointer-events:none;border:1px solid var(--border);border-radius:8px;background:var(--surface-raised);color:var(--foreground);padding:6px 10px;font-size:12px;line-height:17px;max-width:260px;white-space:pre-line}
+.none{color:var(--muted-foreground);margin:auto 0;padding:12px 0}
+.tag{font-size:11px;line-height:16px;padding:0 6px;border-radius:999px;background:var(--muted);color:var(--muted-foreground);white-space:nowrap}
+@media (max-width:800px){.cc-top{padding:8px 12px}.cc-top .b2,.cc-top .fld{min-height:44px}}

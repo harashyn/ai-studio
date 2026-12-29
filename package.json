@@ -1,0 +1,16 @@
+{
+  "name": "ai-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/claude.js --bundle --minify --format=esm --platform=browser --target=es2022 --legal-comments=inline --outfile=docs/js/vendor/anthropic.js",
+    "start": "npx --yes http-server docs -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
