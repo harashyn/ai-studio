@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Harashyn AI Studio</title>
 <meta name="description" content="Harashyn AI Studio: give a goal, get linked tasks, let AI agents do the work and approve every result.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.anthropic.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com/gtag/js; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.anthropic.com https://*.google-analytics.com https://*.analytics.google.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -76,5 +76,6 @@
 </svg>
 <div id="root"><p style="font:14px/20px Inter,system-ui,sans-serif;padding:32px">Opening the studio…</p></div>
 <script type="module" src="js/main.js"></script>
+<script type="module" src="js/ga.js"></script>
 </body>
 </html>
